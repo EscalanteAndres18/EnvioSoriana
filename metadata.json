@@ -1,0 +1,6 @@
+{
+  "name": "Soriana CFD Interface V2",
+  "description": "Modernized interface for communicating with Soriana WebService, featuring state-driven XML transmission and real-time response parsing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
