@@ -1,5 +1,6 @@
 import { useState, useRef } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
+import { Analytics } from '@vercel/analytics/react';
 import { 
   FileCode, 
   Send, 
@@ -432,6 +433,7 @@ MENSAJE:         ${report.mensaje}
 
 
       </div>
+      <Analytics />
     </div>
   );
 }
